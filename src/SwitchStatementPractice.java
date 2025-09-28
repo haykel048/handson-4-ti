@@ -1,15 +1,5 @@
 /**
  * Hands-On Practice: Switch Statement
- *
- * LEARNING OBJECTIVES:
- * 1. Understand switch statement syntax
- * 2. Practice using switch with different data types
- * 3. Learn when to use switch vs if-else if
- *
- * INSTRUCTIONS:
- * 1. Complete all TODO exercises below
- * 2. Run the program to test your solutions
- * 3. Try different values to test all cases
  */
 
 public class SwitchStatementPractice {
@@ -55,7 +45,7 @@ public class SwitchStatementPractice {
 
         // TODO 4: Traffic Light Action
         String trafficLight = "yellow";
-        switch (trafficLight) {
+        switch (trafficLight.toLowerCase()) {
             case "red": System.out.println("Stop and wait"); break;
             case "yellow": System.out.println("Prepare to stop"); break;
             case "green": System.out.println("Go safely"); break;
@@ -99,7 +89,7 @@ public class SwitchStatementPractice {
 
         // TODO 8: Browser Type
         String browser = "chrome";
-        switch (browser) {
+        switch (browser.toLowerCase()) {
             case "chrome": System.out.println("Google Chrome browser"); break;
             case "firefox": System.out.println("Mozilla Firefox browser"); break;
             case "safari": System.out.println("Apple Safari browser"); break;
@@ -119,7 +109,7 @@ public class SwitchStatementPractice {
 
         // TODO 10: File Extension
         String fileExtension = "png";
-        switch (fileExtension) {
+        switch (fileExtension.toLowerCase()) {
             case "jpg": case "png": case "gif":
                 System.out.println("Image file"); break;
             case "mp4": case "avi": case "mkv":
@@ -131,5 +121,3 @@ public class SwitchStatementPractice {
         }
     }
 }
-
-

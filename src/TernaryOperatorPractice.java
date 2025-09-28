@@ -1,15 +1,5 @@
 /**
  * Hands-On Practice: Ternary Operator
- *
- * LEARNING OBJECTIVES:
- * 1. Understand ternary operator syntax
- * 2. Practice writing concise conditional expressions
- * 3. Learn when to use ternary vs if-else
- *
- * INSTRUCTIONS:
- * 1. Complete all TODO exercises below
- * 2. Run the program to test your solutions
- * 3. Compare ternary operator with equivalent if-else
  */
 public class TernaryOperatorPractice {
     public static void main(String[] args) {
@@ -51,8 +41,7 @@ public class TernaryOperatorPractice {
         System.out.println("String length: " + lengthStatus);
 
         // TODO 8: Maximum of Two Numbers
-        int a = 25;
-        int b = 30;
+        int a = 25, b = 30;
         int maximum = (a > b) ? a : b;
         System.out.println("Maximum: " + maximum);
 
