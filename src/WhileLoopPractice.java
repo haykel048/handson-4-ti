@@ -1,17 +1,3 @@
-/**
- * Hands-On Practice: While Loop
- *
- * LEARNING OBJECTIVES:
- * 1. Understand while loop syntax and logic
- * 2. Practice loop control with conditions
- * 3. Learn to avoid infinite loops
- *
- * INSTRUCTIONS:
- * 1. Complete all TODO exercises below
- * 2. Run the program to test your solutions
- * 3. Make sure loops terminate properly
- */
-
 public class WhileLoopPractice {
     public static void main(String[] args) {
         System.out.println("=== WHILE LOOP EXERCISES ===\n");
@@ -82,8 +68,8 @@ public class WhileLoopPractice {
         int index = 0;
         int vowelCount = 0;
         while (index < text.length()) {
-            char c = text.charAt(index);
-            if ("aeiou".indexOf(c) != -1) {
+            char ch = text.charAt(index);
+            if ("aeiou".indexOf(ch) != -1) {
                 vowelCount++;
             }
             index++;
